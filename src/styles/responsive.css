@@ -13,6 +13,7 @@
   .sobre-grid { grid-template-columns: 1fr; gap: 32px; }
   .cert-grid,
   .github-grid,
+  .publications-grid,
   .proj-grid { grid-template-columns: 1fr; }
 
   .projetos-header,
@@ -20,13 +21,13 @@
   section { padding: 56px 0; }
 
   .back-to-top { right: 16px; bottom: 16px; }
-  .exit-print-mode { right: 16px; bottom: 68px; }
   .easter-card { padding: 26px; }
 }
 
 @media (min-width: 641px) and (max-width: 900px) {
   .cert-grid,
-  .github-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .github-grid,
+  .publications-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 900px) {

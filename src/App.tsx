@@ -11,6 +11,7 @@ import { Hero } from './components/Hero';
 import { Navbar } from './components/Navbar';
 import { ProjectModal } from './components/ProjectModal';
 import { Projects } from './components/Projects';
+import { Publications } from './components/Publications';
 import { Skills } from './components/Skills';
 import { VideoModal } from './components/VideoModal';
 import type { Project } from './types/portfolio';
@@ -19,7 +20,6 @@ export function App() {
   const [scrollProgress, setScrollProgress] = useState(0);
   const [scrolled, setScrolled] = useState(false);
   const [showBackToTop, setShowBackToTop] = useState(false);
-  const [printMode, setPrintMode] = useState(false);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [videoProject, setVideoProject] = useState<Project | null>(null);
   const [selectedSkill, setSelectedSkill] = useState<string | null>(null);
@@ -41,11 +41,6 @@ export function App() {
   }, []);
 
   useEffect(() => {
-    document.body.classList.toggle('print-mode', printMode);
-    return () => document.body.classList.remove('print-mode');
-  }, [printMode]);
-
-  useEffect(() => {
     const lockScroll = Boolean(selectedProject || videoProject);
     document.body.style.overflow = lockScroll ? 'hidden' : '';
     return () => { document.body.style.overflow = ''; };
@@ -62,24 +57,20 @@ export function App() {
     return () => document.removeEventListener('keydown', handleEscape);
   }, []);
 
-  function enterPrintMode() {
-    setPrintMode(true);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }
-
   return (
     <>
       <div className="scroll-progress" id="scroll-progress" aria-hidden="true" style={{ width: `${scrollProgress}%` }} />
       <Navbar scrolled={scrolled} />
-      <Hero onPrintMode={enterPrintMode} />
+      <Hero />
       <About />
       <Certificates />
       <Skills selectedSkill={selectedSkill} onSelectSkill={setSelectedSkill} />
       <Projects selectedSkill={selectedSkill} onClearSkill={() => setSelectedSkill(null)} onOpenProject={setSelectedProject} onOpenVideo={setVideoProject} />
+      <Publications />
       <GitHubActivity />
       <Contact />
       <Footer />
-      <FloatingControls showBackToTop={showBackToTop} printMode={printMode} onExitPrintMode={() => setPrintMode(false)} />
+      <FloatingControls showBackToTop={showBackToTop} />
       <EasterEgg />
       <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} onOpenVideo={setVideoProject} />
       <VideoModal project={videoProject} onClose={() => setVideoProject(null)} />
