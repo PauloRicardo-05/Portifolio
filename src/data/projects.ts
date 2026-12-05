@@ -4,7 +4,7 @@ import { assetPath } from '../utils/assetPath';
 export const projects: Project[] = [
   {
     title: 'NASA Space Apps Challenge 2025',
-    image: assetPath('/img/SpaceApps2025.svg'),
+    image: assetPath('/img/SpaceApps2025-v2.svg'),
     imageAlt: 'Arte espacial do NASA Space Apps Challenge 2025',
     type: 'Hackathon · Dados e UI/UX',
     badge: 'Equipe',
@@ -16,7 +16,7 @@ export const projects: Project[] = [
   },
   {
     title: 'NASA Space Apps Challenge 2026',
-    image: assetPath('/img/SpaceApps2026.svg'),
+    image: assetPath('/img/SpaceApps2026-v2.svg'),
     imageAlt: 'Arte espacial do NASA Space Apps Challenge 2026',
     type: 'Hackathon · UI/UX',
     badge: 'Equipe',
