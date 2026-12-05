@@ -24,6 +24,7 @@ export const projects: Project[] = [
     contribution: 'Minha contribuição: desenvolvimento completo de UI/UX, criando uma experiência imersiva e confortável para o usuário.',
     tags: ['UI/UX'],
     githubUrl: 'https://github.com/PauloRicardo-05/nasa-space-apps-2026',
+    demoUrl: 'https://marsrouteplanner.us/',
     videoPlaceholder: true,
   },
   {
