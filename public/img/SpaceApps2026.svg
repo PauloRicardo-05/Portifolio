@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">NASA Space Apps Challenge 2026</title>
+  <desc id="desc">Arte espacial em azul-marinho com estrelas, órbitas e o ano 2026.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09162e"/><stop offset="1" stop-color="#30295d"/></linearGradient>
+    <radialGradient id="planet"><stop stop-color="#f2a2ed"/><stop offset="1" stop-color="#7657bf"/></radialGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1280v720H0z"/>
+  <g fill="#fff" opacity=".8"><circle cx="102" cy="105" r="3"/><circle cx="282" cy="192" r="2"/><circle cx="1167" cy="108" r="3"/><circle cx="1084" cy="558" r="2"/><circle cx="168" cy="570" r="2"/><circle cx="933" cy="194" r="2"/><circle cx="408" cy="590" r="3"/></g>
+  <circle cx="1000" cy="355" r="154" fill="url(#planet)" opacity=".9"/>
+  <ellipse cx="1000" cy="355" rx="244" ry="78" fill="none" stroke="#f3d3fa" stroke-width="5" transform="rotate(-20 1000 355)" opacity=".72"/>
+  <text x="104" y="275" fill="#e8a9f0" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="6">NASA SPACE APPS</text>
+  <text x="96" y="414" fill="#fff" font-family="Arial,sans-serif" font-size="150" font-weight="700">2026</text>
+  <path d="M105 452h330" stroke="#e8a9f0" stroke-width="5"/>
+  <text x="105" y="510" fill="#e4e0ff" font-family="Arial,sans-serif" font-size="28" letter-spacing="3">INTERNATIONAL HACKATHON</text>
+</svg>

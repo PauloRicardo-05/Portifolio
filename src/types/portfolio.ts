@@ -25,6 +25,7 @@ export type Project = {
   demoUrl?: string;
   githubUrl?: string;
   videoUrl?: string;
+  videoPlaceholder?: boolean;
 };
 
 export type GitHubRepo = {

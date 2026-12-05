@@ -3,6 +3,30 @@ import { assetPath } from '../utils/assetPath';
 
 export const projects: Project[] = [
   {
+    title: 'NASA Space Apps Challenge 2025',
+    image: assetPath('/img/SpaceApps2025.svg'),
+    imageAlt: 'Arte espacial do NASA Space Apps Challenge 2025',
+    type: 'Hackathon · Dados e UI/UX',
+    badge: 'Equipe',
+    description: 'Projeto desenvolvido em equipe para o NASA Space Apps Challenge 2025, usando dados para criar uma solução com foco em uma experiência clara e intuitiva.',
+    contribution: 'Minha contribuição: obtenção, junção e tratamento de dados; liderança e planejamento; criação e desenvolvimento do design da interface (UI/UX).',
+    tags: ['Dados', 'UI/UX'],
+    githubUrl: 'https://github.com/PauloRicardo-05/Nasa-Space-Apps-Challenge-2025',
+    videoPlaceholder: true,
+  },
+  {
+    title: 'NASA Space Apps Challenge 2026',
+    image: assetPath('/img/SpaceApps2026.svg'),
+    imageAlt: 'Arte espacial do NASA Space Apps Challenge 2026',
+    type: 'Hackathon · UI/UX',
+    badge: 'Equipe',
+    description: 'Projeto desenvolvido em equipe para o NASA Space Apps Challenge 2026, com uma experiência imersiva e confortável para o usuário.',
+    contribution: 'Minha contribuição: desenvolvimento completo de UI/UX, criando uma experiência imersiva e confortável para o usuário.',
+    tags: ['UI/UX'],
+    githubUrl: 'https://github.com/PauloRicardo-05/nasa-space-apps-2026',
+    videoPlaceholder: true,
+  },
+  {
     title: 'Demonstração Efeito Parallax',
     image: assetPath('/img/Parallax.png'),
     imageAlt: 'Print do projeto Demonstração Efeito Parallax',

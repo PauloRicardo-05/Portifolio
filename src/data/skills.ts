@@ -7,4 +7,5 @@ export const skills: Skill[] = [
   { name: 'Node.js', category: 'software' },
   { name: 'TypeScript', category: 'software' },
   { name: 'UI/UX', category: 'software' },
+  { name: 'Dados', category: 'software' },
 ];

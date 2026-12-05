@@ -45,6 +45,7 @@ export function ProjectCard({ project, expanded = false, onOpen, onOpenVideo }: 
           {project.demoUrl && <a href={project.demoUrl} className="proj-link" target="_blank" rel="noopener"><ExternalIcon />Demo ao vivo</a>}
           {project.githubUrl && <a href={project.githubUrl} className="proj-link" target="_blank" rel="noopener"><GithubIcon />GitHub</a>}
           {project.videoUrl && <button className="proj-link" type="button" onClick={() => onOpenVideo?.(project)}><VideoIcon />Ver demonstração</button>}
+          {!project.videoUrl && project.videoPlaceholder && <span className="proj-link proj-link-placeholder"><VideoIcon />Vídeo em breve</span>}
         </div>
       </div>
     </article>
