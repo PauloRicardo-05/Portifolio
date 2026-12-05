@@ -19,13 +19,7 @@ export function Hero() {
             </div>
           </div>
           <aside className="hero-photo">
-            <img src={assetPath('/img/FotoPaulo.jpeg')} alt="Paulo Ricardo" id="hero-photo" />
-            <div className="hero-accolade">
-              <span className="hero-accolade-label">NASA SPACE APPS · 2026</span>
-              <strong>Global Nominee</strong>
-              <span>3º lugar · Uberlândia</span>
-              <small>Time X Big Dev · maior cidade-sede do Brasil</small>
-            </div>
+            <img src={assetPath('/img/FotoPaulo-Podcast.jpg')} alt="Paulo Ricardo em um estúdio de podcast" id="hero-photo" />
           </aside>
         </div>
       </div>

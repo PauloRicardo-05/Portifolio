@@ -12,6 +12,7 @@ import { Navbar } from './components/Navbar';
 import { ProjectModal } from './components/ProjectModal';
 import { Projects } from './components/Projects';
 import { Publications } from './components/Publications';
+import { Recognition } from './components/Recognition';
 import { Skills } from './components/Skills';
 import { VideoModal } from './components/VideoModal';
 import type { Project } from './types/portfolio';
@@ -62,6 +63,7 @@ export function App() {
       <div className="scroll-progress" id="scroll-progress" aria-hidden="true" style={{ width: `${scrollProgress}%` }} />
       <Navbar scrolled={scrolled} />
       <Hero />
+      <Recognition />
       <About />
       <Certificates />
       <Skills selectedSkill={selectedSkill} onSelectSkill={setSelectedSkill} />
