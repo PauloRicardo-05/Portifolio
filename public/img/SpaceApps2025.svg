@@ -1,16 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
-  <title id="title">NASA Space Apps Challenge 2025</title>
-  <desc id="desc">Arte espacial em azul-marinho com estrelas, órbitas e o ano 2025.</desc>
+  <title id="title">NASA Space Apps Challenge 2025 — Learn, Launch, Lead</title>
+  <desc id="desc">Arte original de exploração espacial com a Terra, foguete e órbitas para o tema Learn, Launch, Lead.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08152f"/><stop offset="1" stop-color="#123c68"/></linearGradient>
-    <radialGradient id="planet"><stop stop-color="#58d6e7"/><stop offset="1" stop-color="#2471a7"/></radialGradient>
+    <linearGradient id="space" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050c22"/><stop offset=".56" stop-color="#103c70"/><stop offset="1" stop-color="#176b91"/></linearGradient>
+    <linearGradient id="earth" x2="0" y2="1"><stop stop-color="#49c6e8"/><stop offset="1" stop-color="#173f87"/></linearGradient>
+    <linearGradient id="rocket" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#b7d4ef"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#69e6ff" stop-opacity=".3"/><stop offset="1" stop-color="#69e6ff" stop-opacity="0"/></radialGradient>
   </defs>
-  <path fill="url(#bg)" d="M0 0h1280v720H0z"/>
-  <g fill="#fff" opacity=".8"><circle cx="102" cy="105" r="3"/><circle cx="282" cy="192" r="2"/><circle cx="1167" cy="108" r="3"/><circle cx="1084" cy="558" r="2"/><circle cx="168" cy="570" r="2"/><circle cx="933" cy="194" r="2"/><circle cx="408" cy="590" r="3"/></g>
-  <circle cx="1000" cy="355" r="154" fill="url(#planet)" opacity=".86"/>
-  <ellipse cx="1000" cy="355" rx="244" ry="78" fill="none" stroke="#bceafa" stroke-width="5" transform="rotate(-20 1000 355)" opacity=".72"/>
-  <text x="104" y="275" fill="#8de5f1" font-family="Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="6">NASA SPACE APPS</text>
-  <text x="96" y="414" fill="#fff" font-family="Arial,sans-serif" font-size="150" font-weight="700">2025</text>
-  <path d="M105 452h330" stroke="#8de5f1" stroke-width="5"/>
-  <text x="105" y="510" fill="#d5e8ff" font-family="Arial,sans-serif" font-size="28" letter-spacing="3">INTERNATIONAL HACKATHON</text>
+  <path fill="url(#space)" d="M0 0h1280v720H0z"/>
+  <circle cx="906" cy="335" r="330" fill="url(#glow)"/>
+  <g fill="#fff"><circle cx="78" cy="94" r="2"/><circle cx="311" cy="70" r="2"/><circle cx="471" cy="166" r="3"/><circle cx="633" cy="83" r="2"/><circle cx="778" cy="150" r="2"/><circle cx="1135" cy="100" r="3"/><circle cx="1202" cy="260" r="2"/><circle cx="101" cy="335" r="2"/><circle cx="528" cy="330" r="2"/><circle cx="1160" cy="473" r="2"/><circle cx="738" cy="559" r="3"/><circle cx="370" cy="604" r="2"/><circle cx="87" cy="535" r="3"/></g>
+  <circle cx="1005" cy="680" r="335" fill="url(#earth)"/>
+  <path d="M692 610c105-69 183-13 253-68 51-40 96-58 154-50 37 5 66-9 96-28" fill="none" stroke="#8ce8ef" stroke-width="7" opacity=".6"/>
+  <path d="M741 671c100-51 161-30 240-76 67-39 128-33 207-63" fill="none" stroke="#79cafa" stroke-width="4" opacity=".45"/>
+  <ellipse cx="964" cy="405" rx="287" ry="87" fill="none" stroke="#8eeaff" stroke-width="3" opacity=".55" transform="rotate(-21 964 405)"/>
+  <g transform="translate(918 326) rotate(38)">
+    <path d="M0-174c42 45 59 107 59 174v121H-59V0c0-67 17-129 59-174Z" fill="url(#rocket)" stroke="#a9d8ef" stroke-width="4"/>
+    <path d="M-59 60-103 119-59 105M59 60l44 59-44-14" fill="#ef4b57" stroke="#ffd2d0" stroke-width="3"/>
+    <path d="M-22 120 0 207l22-87" fill="#ff9b50"/><path d="M-11 122 0 181l11-59" fill="#fff1b5"/>
+    <circle cy="-47" r="23" fill="#2096c7" stroke="#fff" stroke-width="8"/>
+    <path d="M-44 36h88v17h-88z" fill="#e64050"/>
+  </g>
+  <text x="86" y="148" fill="#ff5966" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="7">NASA</text>
+  <path d="M87 167h246" stroke="#ef4856" stroke-width="3"/>
+  <text x="84" y="218" fill="#e7f5ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">SPACE APPS CHALLENGE</text>
+  <text x="78" y="362" fill="#fff" font-family="Arial,sans-serif" font-size="130" font-weight="700">2025</text>
+  <text x="88" y="421" fill="#8ce9fa" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">LEARN · LAUNCH · LEAD</text>
+  <text x="88" y="464" fill="#d2e5fa" font-family="Arial,sans-serif" font-size="19" letter-spacing="2">EXPLORE. BUILD. MAKE AN IMPACT.</text>
 </svg>
