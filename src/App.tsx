@@ -63,8 +63,8 @@ export function App() {
       <div className="scroll-progress" id="scroll-progress" aria-hidden="true" style={{ width: `${scrollProgress}%` }} />
       <Navbar scrolled={scrolled} />
       <Hero />
-      <Recognition />
       <About />
+      <Recognition />
       <Certificates />
       <Skills selectedSkill={selectedSkill} onSelectSkill={setSelectedSkill} />
       <Projects selectedSkill={selectedSkill} onClearSkill={() => setSelectedSkill(null)} onOpenProject={setSelectedProject} onOpenVideo={setVideoProject} />

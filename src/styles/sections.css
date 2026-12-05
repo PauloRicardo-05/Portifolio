@@ -4,7 +4,7 @@
 #hero {
   position: relative;
   isolation: isolate;
-  padding: 94px 0 104px;
+  padding: 94px 0 48px;
   overflow: hidden;
   border-bottom: 0.5px solid var(--clr-border);
   background: radial-gradient(ellipse at 79% 48%, color-mix(in srgb, var(--clr-accent) 8%, transparent), transparent 42%);
@@ -172,7 +172,10 @@
 /* ============================================================
    SOBRE
    ============================================================ */
-#sobre { border-bottom: 0.5px solid var(--clr-border); }
+#sobre {
+  padding: 52px 0 64px;
+  border-bottom: 0.5px solid var(--clr-border);
+}
 
 .sobre-grid {
   display: grid;
