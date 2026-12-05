@@ -1,16 +1,21 @@
 ﻿/* ============================================================
    RESPONSIVO
    ============================================================ */
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .nav-links { display: none; }
   .btn-menu { display: flex; }
 
   #hero { padding: 64px 0 56px; }
 
   .hero-grid { grid-template-columns: 1fr; }
-  .hero-photo { order: 2; margin-top: 18px; }
+  .hero-title { font-size: clamp(42px, 12vw, 58px); }
+  .hero-photo { order: 2; margin-top: 10px; min-height: 390px; }
+  .hero-photo img { max-width: 280px; height: 370px; }
+  .hero-photo::before { width: 300px; height: 300px; right: 0; }
+  .hero-accolade { right: 0; bottom: 0; }
 
   .sobre-grid { grid-template-columns: 1fr; gap: 32px; }
+  .about-focus { grid-template-columns: 1fr 1fr; }
   .cert-grid,
   .github-grid,
   .publications-grid,
@@ -22,6 +27,19 @@
 
   .back-to-top { right: 16px; bottom: 16px; }
   .easter-card { padding: 26px; }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  #hero { padding: 74px 0 82px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(260px, .85fr); gap: 36px; }
+  .hero-title { font-size: clamp(38px, 5vw, 50px); }
+  .hero-photo { min-height: 380px; }
+  .hero-photo img { max-width: 280px; height: 380px; }
+  .hero-photo::before { width: 300px; height: 300px; }
+  .hero-accolade { right: -8px; width: min(280px, 96%); padding: 14px 16px; }
+  .sobre-grid { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 36px; }
+  .about-focus { gap: 9px; }
+  .about-focus-card { padding: 15px; gap: 9px; }
 }
 
 @media (min-width: 641px) and (max-width: 900px) {

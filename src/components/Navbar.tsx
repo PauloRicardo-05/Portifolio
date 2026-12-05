@@ -29,7 +29,7 @@ export function Navbar({ scrolled }: NavbarProps) {
   return (
     <header id="navbar" className={scrolled ? 'scrolled' : ''}>
       <div className="container">
-        <a href="#hero" className="nav-logo">Paulo Ricardo</a>
+        <a href="#hero" className="nav-logo"><span className="nav-mark">PR</span><span>Paulo Ricardo</span></a>
 
         <nav>
           <ul className="nav-links">
